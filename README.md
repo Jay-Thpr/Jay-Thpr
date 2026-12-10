@@ -2,7 +2,7 @@
 
 <h3>Computer Science & Engineering @ UCLA</h3>
 
-<img src="assets/logos/sierra-ventures.png" alt="" height="22" align="absmiddle" />&nbsp;Previously SWE @ Sierra Ventures</h3>
+<h3><img src="assets/logos/sierra-ventures.png" alt="" height="22" align="absmiddle" />&nbsp;Previously SWE @ Sierra Ventures</h3>
 
 <h3><img src="assets/logos/lahacks.svg" alt="" height="22" align="absmiddle" />&nbsp;Tech Director @ LA Hacks &nbsp;·&nbsp; <img src="assets/logos/nova.svg" alt="" height="22" align="absmiddle" />&nbsp;EVP @ Nova</h3>
 
@@ -13,13 +13,13 @@ Interested in AI, developer tools, and distributed systems.
     <td width="65%" valign="top">
       <p><strong>Featured Projects</strong></p>
       <p>
-        <strong><a href="https://github.com/Jay-Thpr/HackMIT">Faultline</a></strong> — Winner @ HackMIT<br>
-        Distributed systems incident responder that tests possible causes instead of guessing.<br>
-        <sub>Python · TypeScript · Docker · OpenTelemetry</sub>
+        <strong><a href="https://github.com/gsonntag/calhacks">Remy</a></strong> — Winner @ CalHacks<br>
+        AI agent that fights hospital bills: checks them against your records and the hospital's own aid policy, then calls billing to get them fixed.<br>
+        <sub>Python · FastAPI · Claude · Twilio · Cartesia</sub>
       </p>
       <br>
       <p>
-        <strong><a href="https://github.com/Tanush-A/Refactorika">Refactorika</a></strong> — Winner @ CalHacks<br>
+        <strong><a href="https://github.com/Tanush-A/Refactorika">Refactorika</a></strong> — Winner @ Cal AI Hackathon<br>
         Refactors Python codebases, runs tests, and rolls back changes that break things.<br>
         <sub>Python · LibCST · rope · pytest</sub>
       </p>
@@ -28,6 +28,12 @@ Interested in AI, developer tools, and distributed systems.
         <strong><a href="https://github.com/Jay-Thpr/Guardian">Guardian</a></strong> — Winner @ SoCal Claude Hackathon<br>
         Browser assistant for older adults that helps with everyday web tasks and flags potential scams.<br>
         <sub>Next.js · FastAPI · Playwright · Supabase · Twilio</sub>
+      </p>
+      <br>
+      <p>
+        <strong><a href="https://github.com/Jay-Thpr/HackMIT">Faultline</a></strong><br>
+        Distributed systems incident responder that tests possible causes instead of guessing.<br>
+        <sub>Python · TypeScript · Docker · OpenTelemetry</sub>
       </p>
     </td>
     <td width="35%" valign="top">
