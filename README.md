@@ -10,39 +10,35 @@ Interested in AI infrastructure, developer tooling, and distributed systems.
 
 ## Featured Projects
 
-<table width="100%">
-  <tr>
-    <td colspan="2" width="100%" valign="top">
-      <h3><a href="https://github.com/gsonntag/calhacks">Remy</a>&nbsp;&nbsp;<img src="https://img.shields.io/badge/Winner-CalHacks-e3b341?style=flat-square&labelColor=161b22" alt="Winner @ CalHacks" align="absmiddle" /></h3>
-      <p>AI agent that fights hospital bills: checks them against your records and the hospital's own aid policy, then calls billing to get them fixed.</p>
-      <sub>Python · FastAPI · Claude · Twilio · Cartesia</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Jay-Thpr/HackMIT">Faultline</a></h3>
-      <p>Distributed systems incident responder that tests possible causes instead of guessing.</p>
-      <sub>Python · TypeScript · Docker · OpenTelemetry</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Tanush-A/Refactorika">Refactorika</a>&nbsp;&nbsp;<img src="https://img.shields.io/badge/Winner-Cal_AI_Hackathon-e3b341?style=flat-square&labelColor=161b22" alt="Winner @ Cal AI Hackathon" align="absmiddle" /></h3>
-      <p>Refactors Python codebases, runs tests, and rolls back changes that break things.</p>
-      <sub>Python · LibCST · rope · pytest</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/viyandabke/Groundhog">Groundhog</a></h3>
-      <p>Multi-agent execution runtime that uses verified discoveries to invalidate dependent strategies, dynamically replan active agents, and prevent redundant work across sessions.</p>
-      <sub>Python · FastAPI · Claude Code · Cognee</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Jay-Thpr/Guardian">Guardian</a>&nbsp;&nbsp;<img src="https://img.shields.io/badge/Winner-SoCal_Claude_Hackathon-e3b341?style=flat-square&labelColor=161b22" alt="Winner @ SoCal Claude Hackathon" align="absmiddle" /></h3>
-      <p>Browser assistant for older adults that helps with everyday web tasks and flags potential scams.</p>
-      <sub>Next.js · FastAPI · Playwright · Supabase · Twilio</sub>
-    </td>
-  </tr>
-</table>
+<p>
+  <strong><a href="https://github.com/gsonntag/calhacks">Remy</a></strong> — Winner @ CalHacks<br>
+  AI agent that fights hospital bills: checks them against your records and the hospital's own aid policy, then calls billing to get them fixed.<br>
+  <sub>Python · FastAPI · Claude · Twilio · Cartesia</sub>
+</p>
+
+<p>
+  <strong><a href="https://github.com/Jay-Thpr/HackMIT">Faultline</a></strong><br>
+  Distributed systems incident responder that tests possible causes instead of guessing.<br>
+  <sub>Python · TypeScript · Docker · OpenTelemetry</sub>
+</p>
+
+<p>
+  <strong><a href="https://github.com/Tanush-A/Refactorika">Refactorika</a></strong> — Winner @ Cal AI Hackathon<br>
+  Refactors Python codebases, runs tests, and rolls back changes that break things.<br>
+  <sub>Python · LibCST · rope · pytest</sub>
+</p>
+
+<p>
+  <strong><a href="https://github.com/viyandabke/Groundhog">Groundhog</a></strong><br>
+  Multi-agent execution runtime that uses verified discoveries to invalidate dependent strategies, dynamically replan active agents, and prevent redundant work across sessions.<br>
+  <sub>Python · FastAPI · Claude Code · Cognee</sub>
+</p>
+
+<p>
+  <strong><a href="https://github.com/Jay-Thpr/Guardian">Guardian</a></strong> — Winner @ SoCal Claude Hackathon<br>
+  Browser assistant for older adults that helps with everyday web tasks and flags potential scams.<br>
+  <sub>Next.js · FastAPI · Playwright · Supabase · Twilio</sub>
+</p>
 
 <img src="assets/divider.svg" alt="" width="100%" height="6" />
 
