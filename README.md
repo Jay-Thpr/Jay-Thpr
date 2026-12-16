@@ -6,50 +6,39 @@
 
 <h3><img src="assets/logos/lahacks.svg" alt="" height="22" align="absmiddle" />&nbsp;Tech Director @ LA Hacks &nbsp;·&nbsp; <img src="assets/logos/nova.svg" alt="" height="22" align="absmiddle" />&nbsp;EVP @ Nova</h3>
 
-Interested in AI, developer tools, and distributed systems.
+Interested in AI infrastructure, developer tooling, and distributed systems.
 
-<table width="100%">
-  <tr>
-    <td width="65%" valign="top">
-      <p><strong>Featured Projects</strong></p>
-      <p>
-        <strong><a href="https://github.com/gsonntag/calhacks">Remy</a></strong> — Winner @ CalHacks<br>
-        AI agent that fights hospital bills: checks them against your records and the hospital's own aid policy, then calls billing to get them fixed.<br>
-        <sub>Python · FastAPI · Claude · Twilio · Cartesia</sub>
-      </p>
-      <br>
-      <p>
-        <strong><a href="https://github.com/Tanush-A/Refactorika">Refactorika</a></strong> — Winner @ Cal AI Hackathon<br>
-        Refactors Python codebases, runs tests, and rolls back changes that break things.<br>
-        <sub>Python · LibCST · rope · pytest</sub>
-      </p>
-      <br>
-      <p>
-        <strong><a href="https://github.com/Jay-Thpr/Guardian">Guardian</a></strong> — Winner @ SoCal Claude Hackathon<br>
-        Browser assistant for older adults that helps with everyday web tasks and flags potential scams.<br>
-        <sub>Next.js · FastAPI · Playwright · Supabase · Twilio</sub>
-      </p>
-      <br>
-      <p>
-        <strong><a href="https://github.com/viyandabke/Groundhog">Groundhog</a></strong><br>
-        Runtime for parallel coding-agent teams with shared memory: verified findings pause, replan, or prune other agents' work, even across sessions.<br>
-        <sub>Python · FastAPI · Claude Code · Cognee</sub>
-      </p>
-      <br>
-      <p>
-        <strong><a href="https://github.com/Jay-Thpr/HackMIT">Faultline</a></strong><br>
-        Distributed systems incident responder that tests possible causes instead of guessing.<br>
-        <sub>Python · TypeScript · Docker · OpenTelemetry</sub>
-      </p>
-    </td>
-    <td width="35%" valign="top">
-      <p><strong>GitHub</strong></p>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Jay-Thpr&theme=github_dark" alt="GitHub stats" width="100%" />
-      <br><br>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Jay-Thpr&theme=github_dark" alt="Top languages by commit" width="100%" />
-    </td>
-  </tr>
-</table>
+## Featured Projects
+
+<p>
+  <strong><a href="https://github.com/gsonntag/calhacks">Remy</a></strong> — Winner @ CalHacks<br>
+  AI agent that fights hospital bills: checks them against your records and the hospital's own aid policy, then calls billing to get them fixed.<br>
+  <sub>Python · FastAPI · Claude · Twilio · Cartesia</sub>
+</p>
+
+<p>
+  <strong><a href="https://github.com/Jay-Thpr/HackMIT">Faultline</a></strong><br>
+  Distributed systems incident responder that tests possible causes instead of guessing.<br>
+  <sub>Python · TypeScript · Docker · OpenTelemetry</sub>
+</p>
+
+<p>
+  <strong><a href="https://github.com/Tanush-A/Refactorika">Refactorika</a></strong> — Winner @ Cal AI Hackathon<br>
+  Refactors Python codebases, runs tests, and rolls back changes that break things.<br>
+  <sub>Python · LibCST · rope · pytest</sub>
+</p>
+
+<p>
+  <strong><a href="https://github.com/viyandabke/Groundhog">Groundhog</a></strong><br>
+  Multi-agent execution runtime that uses verified discoveries to invalidate dependent strategies, dynamically replan active agents, and prevent redundant work across sessions.<br>
+  <sub>Python · FastAPI · Claude Code · Cognee</sub>
+</p>
+
+<p>
+  <strong><a href="https://github.com/Jay-Thpr/Guardian">Guardian</a></strong> — Winner @ SoCal Claude Hackathon<br>
+  Browser assistant for older adults that helps with everyday web tasks and flags potential scams.<br>
+  <sub>Next.js · FastAPI · Playwright · Supabase · Twilio</sub>
+</p>
 
 <img src="assets/divider.svg" alt="" width="100%" height="6" />
 
