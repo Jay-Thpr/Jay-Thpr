@@ -31,6 +31,12 @@ Interested in AI, developer tools, and distributed systems.
       </p>
       <br>
       <p>
+        <strong><a href="https://github.com/viyandabke/Groundhog">Groundhog</a></strong><br>
+        Runtime for parallel coding-agent teams with shared memory: verified findings pause, replan, or prune other agents' work, even across sessions.<br>
+        <sub>Python · FastAPI · Claude Code · Cognee</sub>
+      </p>
+      <br>
+      <p>
         <strong><a href="https://github.com/Jay-Thpr/HackMIT">Faultline</a></strong><br>
         Distributed systems incident responder that tests possible causes instead of guessing.<br>
         <sub>Python · TypeScript · Docker · OpenTelemetry</sub>
