@@ -6,7 +6,7 @@
 
 <h3><img src="assets/logos/lahacks.svg" alt="" height="22" align="absmiddle" />&nbsp;Tech Director @ LA Hacks &nbsp;·&nbsp; <img src="assets/logos/nova.svg" alt="" height="22" align="absmiddle" />&nbsp;EVP @ Nova</h3>
 
-Interested in AI infrastructure, developer tooling, and distributed systems.
+Interested in **AI infrastructure**, **developer tooling**, and **distributed systems**.
 
 ## Featured Projects
 
